@@ -1,1 +1,1 @@
-https://t.tsign.cn/RBMrjGbAgoOG
+http://192.168.7.150:8080/identity/person/agreement?id=5c3fcf408d6833c352ab40e4d81625ff
