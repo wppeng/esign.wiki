@@ -1,1 +1,1 @@
-http://192.168.7.150:8080/identity/person/agreement?id=5c3fcf408d6833c352ab40e4d81625ff
+https://idverify.esign.cn/identity/organize/applyPay?id=77cdf02c25c0a087216725939c753390
