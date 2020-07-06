@@ -1,1 +1,1 @@
-https://testh5.tsign.cn/identity/person/agreement?id=357170cb2707de907711a7dfe8b61552
+https://idverify.esign.cn/identity/person/agreement?id=6ccc7ada93c754ef23771eae14f80a17
