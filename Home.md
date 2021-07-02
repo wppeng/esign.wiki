@@ -1,1 +1,1 @@
-http://support-microfe-mainfront-identity-0723.projectk8s.tsign.cn/microfe/realname/supplier
+http://d76536084317.ngrok.io/identity/person/agreement?id=4b3adacf0dc68bc737978fcbbce5faaa&appId=3438757612
